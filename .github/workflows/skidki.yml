@@ -1,0 +1,48 @@
+name: Скидки с картинок
+on:
+  workflow_dispatch:
+    inputs:
+      tags:
+        description: "Теги магазинов через запятую"
+        default: "libre_ge"
+      max_images:
+        description: "Сколько картинок максимум"
+        default: "8"
+
+permissions:
+  contents: write
+
+concurrency: skidki
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Скачать фото
+        env:
+          TAGS: ${{ inputs.tags || 'libre_ge' }}
+          MAX_IMAGES: ${{ inputs.max_images || '8' }}
+        run: python3 scripts/fetch_posts.py
+      - name: Поставить Claude Code
+        run: npm install -g @anthropic-ai/claude-code
+      - name: Прочитать цены
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          claude -p "$(cat scripts/prompt.md)" --model claude-haiku-5-5 --allowedTools "Read" > "$RUNNER_TEMP/table.md"
+          grep -q '^|' "$RUNNER_TEMP/table.md" || { echo "Claude не вернул таблицу"; exit 1; }
+          { echo "Обновлено: $(TZ=Asia/Tbilisi date '+%d.%m.%Y %H:%M') по Батуми"; echo; cat "$RUNNER_TEMP/table.md"; } > results/skidki.md
+      - name: Сохранить результат
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "moyo-utro"
+          git config user.email "actions@users.noreply.github.com"
+          git add results/skidki.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Скидки: обновление"
+          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD
