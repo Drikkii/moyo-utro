@@ -33,7 +33,7 @@ jobs:
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
-          claude -p "$(cat scripts/prompt.md)" --model claude-haiku-5-5 --allowedTools "Read" > "$RUNNER_TEMP/table.md"
+          claude -p "$(cat scripts/prompt.md)" --model claude-haiku-5-5 --allowedTools "Read" > "$RUNNER_TEMP/table.md" || { echo "Claude завершился с ошибкой:"; cat "$RUNNER_TEMP/table.md"; exit 1; }
           grep -q '^|' "$RUNNER_TEMP/table.md" || { echo "Claude не вернул таблицу"; exit 1; }
           { echo "Обновлено: $(TZ=Asia/Tbilisi date '+%d.%m.%Y %H:%M') по Батуми"; echo; cat "$RUNNER_TEMP/table.md"; } > results/skidki.md
       - name: Сохранить результат
