@@ -1,24 +1,24 @@
-Обновлено: 17.12.2026 15:04 по Батуми
+Обновлено: 17.12.2026 15:06 по Батуми
 
 | Товар | Магазин | Было, ₾ | Стало, ₾ | До | Ссылка |
 |---|---|---|---|---|---|
-| Яблоки Фуджи, 1 кг | Libre | 2.55 | 1.99 | 20.12 и 22.12 | https://t.me/skidki_ge/76382 |
-| Апельсины, 1 кг | Libre | 3.55 | 2.59 | 20.12 и 22.12 | https://t.me/skidki_ge/76382 |
-| Бананы, 1 кг | Libre | 4.40 | 3.99 | 20.12 и 22.12 | https://t.me/skidki_ge/76382 |
-| Киви, 1 кг | Libre | 4.35 | 3.79 | 20.12 и 22.12 | https://t.me/skidki_ge/76382 |
-| Ананас, 1 кг | Libre | 8.45 | 6.99 | 20.12 и 22.12 | https://t.me/skidki_ge/76382 |
-| Помело, 1 кг | Libre | 7.45 | 4.49 | 20.12 и 22.12 | https://t.me/skidki_ge/76382 |
-| Томаты черри, 650 г | Libre | 6.49 | 4.69 | 20.12 и 22.12 | https://t.me/skidki_ge/76382 |
-| Яйца | Libre | — | 4.49 | 22.12 | https://t.me/skidki_ge/76328 |
-| Курица | Libre | 7.50 | 6.49 | 22.12 | https://t.me/skidki_ge/76328 |
+| Помело, 1 кг | Libre | 7.45 | 4.49 | 22.12 | https://t.me/skidki_ge/76382 |
+| Ананас, 1 кг | Libre | 8.45 | 6.99 | 22.12 | https://t.me/skidki_ge/76382 |
+| Апельсин, 1 кг | Libre | 3.55 | 2.59 | 22.12 | https://t.me/skidki_ge/76382 |
+| Яблоки Фуджи, 1 кг | Libre | 2.55 | 1.99 | 22.12 | https://t.me/skidki_ge/76382 |
+| Помидоры черри, 650 г | Libre | 6.49 | 4.69 | 22.12 | https://t.me/skidki_ge/76382 |
+| Киви, 1 кг | Libre | 4.35 | 3.79 | 22.12 | https://t.me/skidki_ge/76382 |
+| Бананы, 1 кг | Libre | 4.40 | 3.99 | 22.12 | https://t.me/skidki_ge/76382 |
+| Куриное филе | Libre | — | 6.49 | 22.12 | https://t.me/skidki_ge/76328 |
+| Рыбное филе | Libre | 8.45 | 5.49 | 22.12 | https://t.me/skidki_ge/76328 |
+| Красная рыба слабосолёная | Libre | 12.95 | 6.99 | 22.12 | https://t.me/skidki_ge/76328 |
 | Скумбрия копчёная | Libre | 54.90 | 38.99 | 22.12 | https://t.me/skidki_ge/76328 |
-| Филе рыбы | Libre | 8.45 | 5.49 | 22.12 | https://t.me/skidki_ge/76328 |
-| Красная рыба, филе | Libre | 12.95 | 6.99 | 22.12 | https://t.me/skidki_ge/76328 |
-| Вареники, 800 г | Libre | 9.15 | 5.99 | 22.12 | https://t.me/skidki_ge/76328 |
-| Вареники | Libre | 6.95 | 4.99 | 22.12 | https://t.me/skidki_ge/76382 |
-| Овощи весенняя смесь Vici, 400 г | Libre | 9.95 | 5.99 | 22.12 | https://t.me/skidki_ge/76382 |
-| Картофель фри рифленый Vici, 750 г | Libre | 10.95 | 6.99 | 22.12 | https://t.me/skidki_ge/76382 |
-| Вишня без косточек Vici, 300 г | Libre | 14.95 | 8.99 | 22.12 | https://t.me/skidki_ge/76382 |
-| Блины | Libre | 2.90 | 1.99 | 22.12 | https://t.me/skidki_ge/76382 |
-| Лобиани замороженные | Libre | 4.20 | 2.99 | 22.12 | https://t.me/skidki_ge/76382 |
-| Пицца с салями Classic | Libre | 9.95 | 5.99 | 20.12 | https://t.me/skidki_ge/76382 |
+| Молоко Santa 2,5%, 1 л | Libre | — | 3.99 | 22.12 | https://t.me/skidki_ge/76328 |
+| Масло Lurpak | Libre | — | 5.99 | 22.12 | https://t.me/skidki_ge/76328 |
+| Сыр для хачапури | Libre | 5.20 | 2.99 | 20.12 | https://t.me/skidki_ge/76382 |
+| Яйца | Libre | — | 4.49 | 22.12 | https://t.me/skidki_ge/76328 |
+| Смесь овощей Vici, 400 г | Libre | 9.95 | 5.99 | 22.12 | https://t.me/skidki_ge/76382 |
+| Черешня без косточки Vici, 300 г | Libre | 14.95 | 8.99 | 22.12 | https://t.me/skidki_ge/76382 |
+| Картофель фри Vici, 750 г | Libre | 10.95 | 6.99 | 22.12 | https://t.me/skidki_ge/76382 |
+| Вареники, 800 г | Libre | 6.95 | 4.99 | 22.12 | https://t.me/skidki_ge/76382 |
+| Чебуреки | Libre | 5.90 | 4.49 | 20.12 | https://t.me/skidki_ge/76382 |
