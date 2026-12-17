@@ -1,0 +1,25 @@
+name: Погода в Батуми
+on:
+  schedule:
+    - cron: "47 21 * * *" # 01:47 по Батуми; GitHub может задержать запуск
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/pogoda.py
+      - name: Сохранить
+        run: |
+          git config user.name "moyo-utro"
+          git config user.email "actions@users.noreply.github.com"
+          git add results/pogoda.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Погода: обновление"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1
