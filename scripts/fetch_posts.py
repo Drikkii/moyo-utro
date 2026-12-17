@@ -38,9 +38,11 @@ def main():
     lines, n = [], 0
     for pid in sorted(posts, reverse=True):
         text, photos = posts[pid]
-        if not photos or not any(f"#{t}" in text.lower().replace("# ", "#") for t in TAGS):
+        if not photos or "#" not in text:
             continue
-        for src in photos:
+        if "*" not in TAGS and not any(f"#{t}" in text.lower().replace("# ", "#") for t in TAGS):
+            continue
+        for src in photos[:4]:  # не больше 4 фото с поста, чтобы влезло больше магазинов
             if n >= MAX_IMAGES:
                 break
             if src.startswith("//"):
@@ -51,7 +53,7 @@ def main():
             name = f"img{n:02}.jpg"
             (OUT / name).write_bytes(get(src))
             lines.append(f"{name} | https://t.me/{CHANNEL}/{pid} | {text[:200]}")
-    (OUT / "index.txt").write_text("\n".join(lines), encoding="utf-8")
+    (OUT / "index.txt").write_text("\n".join(["Сегодня: " + __import__("datetime").date.today().isoformat()] + lines), encoding="utf-8")
     print(f"posts seen: {len(posts)}, images saved: {n}")
     if not n:
         sys.exit("Не нашёл ни одной картинки по тегам: " + ", ".join(TAGS))

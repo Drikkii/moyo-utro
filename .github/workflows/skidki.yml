@@ -1,13 +1,15 @@
 name: Скидки с картинок
 on:
+  schedule:
+    - cron: "17 21 * * *" # 01:17 по Батуми; GitHub может задержать запуск
   workflow_dispatch:
     inputs:
       tags:
         description: "Теги магазинов через запятую"
-        default: "libre_ge"
+        default: "*"
       max_images:
         description: "Сколько картинок максимум"
-        default: "8"
+        default: "36"
 
 permissions:
   contents: write
@@ -24,8 +26,8 @@ jobs:
           persist-credentials: false
       - name: Скачать фото
         env:
-          TAGS: ${{ inputs.tags || 'libre_ge' }}
-          MAX_IMAGES: ${{ inputs.max_images || '8' }}
+          TAGS: ${{ inputs.tags || '*' }}
+          MAX_IMAGES: ${{ inputs.max_images || '36' }}
         run: python3 scripts/fetch_posts.py
       - name: Поставить Claude Code
         run: npm install -g @anthropic-ai/claude-code
