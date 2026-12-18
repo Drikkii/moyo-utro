@@ -1,24 +1,24 @@
-Обновлено: 18.12.2026 04:38 по Батуми
+Обновлено: 19.12.2026 02:08 по Батуми
 
 | Товар | Магазин | Было, ₾ | Стало, ₾ | До | Ссылка |
 |---|---|---|---|---|---|
-| Помело, 1 кг | Libre | 7.45 | 4.49 | — | https://t.me/skidki_ge/76382 |
-| Ананас, 1 кг | Libre | 8.45 | 6.99 | — | https://t.me/skidki_ge/76382 |
-| Апельсины, 1 кг | Libre | 3.55 | 2.59 | — | https://t.me/skidki_ge/76382 |
-| Яблоки «Фуджи», 1 кг | Libre | 2.55 | 1.99 | — | https://t.me/skidki_ge/76382 |
-| Киви, 1 кг | Libre | 4.35 | 3.79 | — | https://t.me/skidki_ge/76382 |
-| Помидоры черри, 650 г | Libre | 6.49 | 4.69 | — | https://t.me/skidki_ge/76382 |
-| Куриное филе замороженное, 1 кг | Daily | 15.30 | 7.49 | 20.12 | https://t.me/skidki_ge/76372 |
-| Куриное филе замороженное, 1 кг | Nikora | 15.30 | 8.59 | 23.12 | https://t.me/skidki_ge/76386 |
-| Хек-стейк «Грако», 800 г | Daily | 12.70 | 8.99 | 20.12 | https://t.me/skidki_ge/76372 |
-| Говядина замороженная «Грако», 700 г | Daily | 15.95 | 12.99 | 20.12 | https://t.me/skidki_ge/76372 |
-| Кебаб «Кулинари», 600 г | Daily | 8.95 | 4.99 | 20.12 | https://t.me/skidki_ge/76372 |
-| Молоко 2.5%, 1 л | Kalata | 4.95 | 3.99 | 22.12 | https://t.me/skidki_ge/76396 |
-| Молоко Oldenburger 1.5%, 1 л | Nikora | 7.60 | 3.99 | 23.12 | https://t.me/skidki_ge/76386 |
-| Мацони 3.2%, 400 г | Nikora | 2.85 | 1.89 | 23.12 | https://t.me/skidki_ge/76386 |
-| Сметана 12%, 400 г | Nikora | 4.75 | 3.79 | 23.12 | https://t.me/skidki_ge/76386 |
-| Масло Lurpak несолёное, 400 г | Nikora | 24.95 | 11.99 | 23.12 | https://t.me/skidki_ge/76386 |
-| Гречка, 1 кг | Kalata | 1.29 | 0.99 | 22.12 | https://t.me/skidki_ge/76396 |
-| Рис, 1 кг | Kalata | 1.99 | 1.59 | 22.12 | https://t.me/skidki_ge/76396 |
-| Пренатальные витамины Solgar, −40% | PSP | — | — | 18.12 | https://t.me/skidki_ge/76405 |
-| Orthomol Immun, −40% | PSP | — | — | 18.12 | https://t.me/skidki_ge/76405 |
+| Грейпфрут красный | Carrefour | — | 2.95 | 21.12 | https://t.me/skidki_ge/76470 |
+| Лимоны | Carrefour | — | 2.45 | 21.12 | https://t.me/skidki_ge/76470 |
+| Курица целая замороженная, 1 кг | Daily | 10.30 | 7.99 | 20.12 | https://t.me/skidki_ge/76448 |
+| Бекон копчёный, 1 кг | Carrefour | 49.90 | 18.99 | 21.12 | https://t.me/skidki_ge/76470 |
+| Ветчина «Бавариан», 750 г | Kalata | 15.95 | 10.99 | 20.12 | https://t.me/skidki_ge/76463 |
+| Колбаса вареная «Мадиани», 900 г | Kalata | 6.70 | 4.49 | 20.12 | https://t.me/skidki_ge/76463 |
+| Сосиски «Premio», 2 шт. в упаковке | Ori Nabiji | 5.20 | 2.99 | 20.12 | https://t.me/skidki_ge/76424 |
+| Молоко 3,2%, 1 л | Spar | 5.60 | 3.29 | 20.12 | https://t.me/skidki_ge/76430 |
+| Сметана 20%, 300 г | Spar | 3.95 | 2.59 | 20.12 | https://t.me/skidki_ge/76430 |
+| Крем-сыр «Labne» (President), 200 г | Spar | 6.40 | 4.99 | 20.12 | https://t.me/skidki_ge/76430 |
+| Греческий йогурт «Kolios» 2%, 500 г | Spar | 9.95 | 5.99 | 20.12 | https://t.me/skidki_ge/76430 |
+| Греческий йогурт «Authentic Greek» | Libre | 9.95 | 5.99 | 20.12 | https://t.me/skidki_ge/76458 |
+| Мацони 3,2%, 350 г | Spar | 2.95 | 2.19 | 20.12 | https://t.me/skidki_ge/76430 |
+| Творог, 170 г | Spar | 4.45 | 3.49 | 20.12 | https://t.me/skidki_ge/76430 |
+| Творог 4%, 250 г | Ori Nabiji | 3.75 | 2.49 | 20.12 | https://t.me/skidki_ge/76424 |
+| Сыр «Санебо» 45% | Libre | 23.45 | 13.99 | 20.12 | https://t.me/skidki_ge/76458 |
+| Сыр «Санебо» 45%, 230 г | Spar | 13.45 | 8.99 | 20.12 | https://t.me/skidki_ge/76430 |
+| Яйца куриные, лоток | Libre | 8.60 | 5.99 | 20.12 | https://t.me/skidki_ge/76458 |
+| Рис басмати «Lal Qilla», 1 кг | Ori Nabiji | 5.99 | 4.29 | 20.12 | https://t.me/skidki_ge/76424 |
+| Мука пшеничная «La Famiglia», высший сорт | Libre | 4.60 | 3.49 | 20.12 | https://t.me/skidki_ge/76458 |
