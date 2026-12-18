@@ -17,3 +17,5 @@ A small personal automation that prepares a "morning digest" every day with **no
 ## Stack
 
 Python (stdlib only), GitHub Actions, Claude Code CLI, Open-Meteo API.
+
+Author: [Pavel (Drikkii)](https://github.com/Drikkii), full-stack JS/TS developer.
