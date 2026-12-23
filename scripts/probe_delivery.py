@@ -24,24 +24,14 @@ def get(url):
         return 0, type(e).__name__
 
 
-out, robots = [], {}
-for url in URLS:
-    host = "https://" + urllib.parse.urlparse(url).netloc
-    if host not in robots:
-        code, text = get(host + "/robots.txt")
-        rp = urllib.robotparser.RobotFileParser()
-        rp.parse(text.splitlines() if code == 200 else [])
-        robots[host] = rp
-        out.append(f"## robots {host}: {code}")
-    if not robots[host].can_fetch(UA, url):
-        out.append(f"## {url}\nrobots.txt запрещает, не открываю")
-        continue
+import time
+out = []
+for url, key in [("https://glovoapp.com/ka/ge/batumi/stores/nikora-bat", "2,85"),
+                 ("https://wolt.com/en/geo/batumi/venue/ioli-batumi", "5.65")]:
     code, page = get(url)
-    plain = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", page, flags=re.S)
-    plain = " ".join(re.sub(r"<[^>]+>", " ", plain).split())
-    hits = [m.start() for m in re.finditer(r"₾|GEL", plain)]
-    out.append(f"## {url}\nstatus {code}, bytes {len(page)}, price marks {len(hits)}")
-    out += [plain[max(0, i - 80): i + 30] for i in hits[5:45:4]]
-    out += sorted(set(re.findall(r"/venue/[a-z0-9-]+", page)))[:15]
+    out.append(f"## {url} {code}")
+    for i in [m.start() for m in re.finditer(re.escape(key), page)][:3]:
+        out.append("-----\n" + page[max(0, i - 1500): i + 300])
+    out.append("json scripts: " + str([(a, len(b)) for a, b in re.findall(r"<script([^>]*json[^>]*)>(.*?)</script>", page, re.S)]))
+    time.sleep(5)
 pathlib.Path("results/probe.txt").write_text("\n".join(out), encoding="utf-8")
-print("\n".join(out))
