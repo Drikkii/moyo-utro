@@ -1,0 +1,19 @@
+name: Проба доставок
+on:
+  push:
+    branches: [probe-delivery]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/probe_delivery.py
+      - run: |
+          git config user.name "moyo-utro"
+          git config user.email "actions@users.noreply.github.com"
+          git add results/probe.txt
+          git commit -m "Проба доставок: результат"
+          git push
