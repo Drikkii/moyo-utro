@@ -9,7 +9,7 @@ on:
         default: "*"
       max_images:
         description: "Сколько картинок максимум"
-        default: "36"
+        default: "60"
 
 permissions:
   contents: write
@@ -27,7 +27,7 @@ jobs:
       - name: Скачать фото
         env:
           TAGS: ${{ inputs.tags || '*' }}
-          MAX_IMAGES: ${{ inputs.max_images || '36' }}
+          MAX_IMAGES: ${{ inputs.max_images || '60' }}
         run: python3 scripts/fetch_posts.py
       - name: Поставить Claude Code
         run: npm install -g @anthropic-ai/claude-code
