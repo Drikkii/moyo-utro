@@ -29,6 +29,8 @@ jobs:
           TAGS: ${{ inputs.tags || '*' }}
           MAX_IMAGES: ${{ inputs.max_images || '60' }}
         run: python3 scripts/fetch_posts.py
+      - name: Скидки из доставок
+        run: python3 scripts/fetch_delivery.py
       - name: Поставить Claude Code
         run: npm install -g @anthropic-ai/claude-code
       - name: Прочитать цены
