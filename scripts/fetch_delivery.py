@@ -6,8 +6,16 @@ SOURCES = [  # (магазин, адрес)
     ("Nikora (Glovo)", "https://glovoapp.com/ka/ge/batumi/stores/nikora-bat"),
     ("Agrohub (Glovo)", "https://glovoapp.com/ka/ge/batumi/stores/agrohubbat"),
     ("IOLI (Wolt)", "https://wolt.com/en/geo/batumi/venue/ioli-batumi"),
+    ("Spar (Wolt)", "https://wolt.com/en/geo/batumi/venue/spar-gorgiladze"),
+    ("Carrefour (Wolt)", "https://wolt.com/en/geo/batumi/venue/carrefour-batumi"),
+    ("Daily (Wolt)", "https://wolt.com/en/geo/batumi/venue/daily-batumi"),
+    ("Libre (Wolt)", "https://wolt.com/en/geo/batumi/venue/libre-batumi-gorgasali-622"),
+    ("Magniti (Wolt)", "https://wolt.com/en/geo/batumi/venue/magniti-pushkini"),
+    ("Goodwill (Wolt)", "https://wolt.com/en/geo/batumi/venue/goodwill-batumi"),
+    ("Europroduct (Wolt)", "https://wolt.com/en/geo/batumi/venue/europroduct-batumi"),
+    ("Wolt Market (Wolt)", "https://wolt.com/en/geo/batumi/venue/wolt-market-batumi"),
 ]
-PER_STORE = 40
+PER_STORE = 15
 OUT = pathlib.Path(os.environ.get("OUT", "work"))
 
 
@@ -69,7 +77,7 @@ def main():
             lines += [f"{n} | {store} | {o:.2f} | {p:.2f} | {url}" for n, o, p in best]
         except Exception as e:
             print(f"{store}: не получилось ({type(e).__name__}: {e})")
-        time.sleep(5)
+        time.sleep(20)
     (OUT / "delivery.txt").write_text("\n".join(lines), encoding="utf-8")
 
 
