@@ -1,19 +1,36 @@
-Nikora (Glovo): скидок 20, взято 20
-Agrohub (Glovo): скидок 20, взято 20
-IOLI (Wolt): скидок 12, взято 12
-
-
-ლუდი 2.5ლ პეტი ბავარია | Nikora (Glovo) | 16.95 | 8.99 | https://glovoapp.com/ka/ge/batumi/stores/nikora-bat
-რძე ულტრაპასტერიზებული 1.5% 1ლ ოლდენბურგერი | Nikora (Glovo) | 7.50 | 3.99 | https://glovoapp.com/ka/ge/batumi/stores/nikora-bat
-მინერალური წყალი 1ლ ლიკანი | Nikora (Glovo) | 1.99 | 1.19 | https://glovoapp.com/ka/ge/batumi/stores/nikora-bat
-შოკოლადის ბატონი დუო 64გრ კიტ კეტი | Nikora (Glovo) | 4.95 | 2.99 | https://glovoapp.com/ka/ge/batumi/stores/nikora-bat
-ალპენ გოლდი შოკოლადის ფილა თხილით და ქიშმიშით 85გრ | IOLI (Wolt) | 5.95 | 1.99 | https://wolt.com/en/geo/batumi/venue/ioli-batumi
-შოკოლადის ფილა ალპენ გოლდი რძიანი 85გრ | IOLI (Wolt) | 5.95 | 1.99 | https://wolt.com/en/geo/batumi/venue/ioli-batumi
-პუდინგი/ვალიო/პროტეინით/შოკოლადის/უშაქრო/ულაქტოზო/180გრ | IOLI (Wolt) | 6.45 | 4.49 | https://wolt.com/en/geo/batumi/venue/ioli-batumi
-იოგურტი / მილა / მარწყვის 3.5% / 115გრ | IOLI (Wolt) | 1.45 | 1.09 | https://wolt.com/en/geo/batumi/venue/ioli-batumi
-Red Bull ენერგეტიკული სასმელი Yellow 0.250ლ | IOLI (Wolt) | 4.99 | 3.89 | https://wolt.com/en/geo/batumi/venue/ioli-batumi
-იჩიმი აირანი 285გრ | IOLI (Wolt) | 2.55 | 1.99 | https://wolt.com/en/geo/batumi/venue/ioli-batumi
-ხამონი /კოსტა ბრავა/ სერანო 100გრ | IOLI (Wolt) | 9.95 | 7.99 | https://wolt.com/en/geo/batumi/venue/ioli-batumi
-ხაჭო /სანტინო/ 320გრ | IOLI (Wolt) | 6.95 | 5.59 | https://wolt.com/en/geo/batumi/venue/ioli-batumi
-სოუსი/ასტორია/ ყველით/233გრ | IOLI (Wolt) | 4.79 | 3.99 | https://wolt.com/en/geo/batumi/venue/ioli-batumi
-კვერცხი კუმისი I კატ. 10ც | IOLI (Wolt) | 5.65 | 4.99 | https://wolt.com/en/geo/batumi/venue/ioli-batumi
+https://glovoapp.com/ka/ge/batumi/: ok, links 4
+https://glovoapp.com/ka/ge/batumi/categories/food_1: ok, links 52
+https://glovoapp.com/ka/ge/batumi/stores/nikora-bat: ok, links 3
+https://wolt.com/en/geo/batumi: ok, links 69
+https://wolt.com/en/geo/batumi/brands: ok, links 69
+https://wolt.com/en/geo/batumi/brand/spar: ok, links 5
+https://wolt.com/en/geo/batumi/brand/carrefour: ok, links 1
+https://wolt.com/en/geo/batumi/brand/libre: ok, links 2
+https://wolt.com/en/geo/batumi/brand/daily: ok, links 1
+https://wolt.com/en/geo/batumi/brand/magniti: ok, links 3
+https://wolt.com/en/geo/batumi/brand/2-nabiji: HTTP Error 404: Not Found
+/en/ge/batumi/stores/nikora-bat
+/en/geo/batumi/venue/carrefour-batumi
+/en/geo/batumi/venue/daily-batumi
+/en/geo/batumi/venue/europroduct-batumi
+/en/geo/batumi/venue/goodwill-batumi
+/en/geo/batumi/venue/ioli-batumi
+/en/geo/batumi/venue/libre-batumi-gorgasali-622
+/en/geo/batumi/venue/libre-batumi-tabidze-676
+/en/geo/batumi/venue/magniti-batumi-maiakovski
+/en/geo/batumi/venue/magniti-inasaridze
+/en/geo/batumi/venue/magniti-pushkini
+/en/geo/batumi/venue/smart-batumi
+/en/geo/batumi/venue/spar-batumi
+/en/geo/batumi/venue/spar-batumi-pirosmani-075
+/en/geo/batumi/venue/spar-batumi-vazha
+/en/geo/batumi/venue/spar-gasmakhurdia
+/en/geo/batumi/venue/spar-gorgiladze
+/en/geo/batumi/venue/tursa-batumi
+/en/geo/batumi/venue/wolt-market-batumi
+/ka/ge/batumi/categories/aptiaki-da-silamaze_3
+/ka/ge/batumi/categories/food_1
+/ka/ge/batumi/categories/maghaziebi_22
+/ka/ge/batumi/categories/sakvebi_1
+/ka/ge/batumi/categories/sursati_4
+/ka/ge/batumi/stores/nikora-bat
