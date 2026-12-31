@@ -1,53 +1,51 @@
-Обновлено: 30.12.2026 03:53 по Батуми
+Обновлено: 01.01.2027 03:50 по Батуми
 
 | Товар | Магазин | Было, ₾ | Стало, ₾ | Стало, ₽ | До | Ссылка |
 |---|---|---|---|---|---|---|
-| ⭐ Мандарины (импорт), 1 кг | Daily | 4,75 | 3,99 | 136 | 03.01 | https://t.me/skidki_ge/77043 |
-| ⭐ Апельсины (импорт), 1 кг | Daily | 3,95 | 3,29 | 112 | 03.01 | https://t.me/skidki_ge/77043 |
-| ⭐ Киви (импорт), 1 кг | Daily | 5,25 | 3,99 | 136 | 03.01 | https://t.me/skidki_ge/77043 |
-| ⭐ Ананас, 1 шт. | Ori Nabiji | — | 8,45 | 287 | 30.12 | https://t.me/skidki_ge/77018 |
-| ⭐ Помидоры резаные «Regia», 400 г | Agrohub (Glovo) | 4,90 | 2,95 | 100 | — | https://glovoapp.com/ka/ge/batumi/stores/agrohubbat |
-| ⭐ Молоко ультрапастеризованное 1,5%, 1 л | Nikora (Glovo) | 7,50 | 3,99 | 136 | — | https://glovoapp.com/ka/ge/batumi/stores/nikora-bat |
-| ⭐ Молоко 2,5%, 1 л «Санте» | Daily | 5,70 | 2,99 | 102 | 31.12 | https://t.me/skidki_ge/77034 |
-| ⭐ Молоко ультрапастеризованное 3,1%, 1 л «Савушкин» | Europroduct | 7,95 | 4,99 | 170 | 03.01 | https://t.me/skidki_ge/76986 |
-| ⭐ Сулугуни «Санэбо», 530 г | Daily | 22,50 | 15,99 | 544 | 31.12 | https://t.me/skidki_ge/77034 |
-| ⭐ Имерули «Санэбо», 300 г | Carrefour | 12,95 | 7,99 | 272 | 31.12 | https://t.me/skidki_ge/76968 |
-| ⭐ Плавленый сыр «Viola», 200 г | Europroduct | 9,95 | 4,99 | 170 | 03.01 | https://t.me/skidki_ge/76986 |
-| ⭐ Мацони «Сантино», 400 г | Daily | 2,50 | 2,09 | 71 | 31.12 | https://t.me/skidki_ge/77034 |
-| ⭐ Мацони, 400 г | Kalata | 2,15 | 1,99 | 68 | 12.01 | https://t.me/skidki_ge/77048 |
-| ⭐ Мацони 3,2% «Санте», 400 г | Agrohub (Glovo) | 3,20 | 2,30 | 78 | — | https://glovoapp.com/ka/ge/batumi/stores/agrohubbat |
-| ⭐ Греческий йогурт 2% «Kolios», 6×500 г | Spar | 9,95 | 5,99 | 204 | 31.12 | https://t.me/skidki_ge/77027 |
-| ⭐ Греческий йогурт безлактозный 2%, 150 г «Mevgal» | Wolt Market (Wolt) | 3,90 | 3,39 | 115 | — | https://wolt.com/en/geo/batumi/venue/wolt-market-batumi |
-| ⭐ Яйца «Kumisi» категории 0, 15 шт. | Wolt Market (Wolt) | 9,90 | 9,19 | 312 | — | https://wolt.com/en/geo/batumi/venue/wolt-market-batumi |
-| ⭐ Яйца «Kumisi» категории I, 10 шт. | Wolt Market (Wolt) | 5,90 | 5,50 | 187 | — | https://wolt.com/en/geo/batumi/venue/wolt-market-batumi |
-| ⭐ Шоколад KitKat, 99 г | Daily | 8,20 | 2,99 | 102 | 31.12 | https://t.me/skidki_ge/76978 |
-| ⭐ Шоколад Milka, 90 г | Daily | 7,95 | 2,99 | 102 | 31.12 | https://t.me/skidki_ge/76978 |
-| ⭐ Шоколад Milka Oreo, 92 г | Daily | 5,80 | 2,99 | 102 | 31.12 | https://t.me/skidki_ge/76978 |
-| ⭐ Шоколад Ritter Sport с пралине, 100 г | Europroduct (Wolt) | 10,95 | 7,49 | 255 | — | https://wolt.com/en/geo/batumi/venue/europroduct-batumi |
-| ⭐ Шоколадные палочки Mozart, 200 г | Europroduct | 14,95 | 11,99 | 408 | 03.01 | https://t.me/skidki_ge/76986 |
-| ⭐ Конфеты «Sky Candy» вишнёвые, 130 г | Europroduct (Wolt) | 7,40 | 4,99 | 170 | — | https://wolt.com/en/geo/batumi/venue/europroduct-batumi |
-| ⭐ Конфеты «Ярче!» с арахисом | Ori Nabiji | 6,85 | 3,99 | 136 | 30.12 | https://t.me/skidki_ge/77018 |
-| ⭐ Чурчхела «Sabino» с грецким орехом | Daily | 4,95 | 3,49 | 119 | 31.12 | https://t.me/skidki_ge/76978 |
-| ⭐ Печенье «Teisti» Choco Pie, 12 шт. | Spar (Wolt) | 9,95 | 5,99 | 204 | — | https://wolt.com/en/geo/batumi/venue/spar-gorgiladze |
-| ⭐ Бисквит «Datunia» с молоком, 150 г | Nikora (Glovo) | 7,85 | 3,49 | 119 | — | https://glovoapp.com/ka/ge/batumi/stores/nikora-bat |
-| ⭐ Лимонад «Зедазени» грушевый, 2 л | Magniti | 4,65 | 2,49 | 85 | 31.12 | https://t.me/skidki_ge/77030 |
-| ⭐ Coca-Cola, 1,5 л | Nikora (Glovo) | 3,75 | 2,49 | 85 | — | https://glovoapp.com/ka/ge/batumi/stores/nikora-bat |
-| ⭐ Coca-Cola, 1 л | Agrohub (Glovo) | 2,85 | 1,80 | 61 | — | https://glovoapp.com/ka/ge/batumi/stores/agrohubbat |
-| ⭐ Нектар «Don Simon», 1 л | Spar | 5,99 | 2,99 | 102 | 31.12 | https://t.me/skidki_ge/77027 |
-| ⭐ Сок «Sokovita», 1,93 л | Magniti | 5,99 | 3,99 | 136 | 31.12 | https://t.me/skidki_ge/77030 |
-| ⭐ Сок апельсиновый 100%, 0,75 л «Kampa» | Nikora (Glovo) | 8,45 | 4,99 | 170 | — | https://glovoapp.com/ka/ge/batumi/stores/nikora-bat |
-| ⭐ Холодный чай персиковый «Fuze Tea», 1 л | Nikora (Glovo) | 2,99 | 1,99 | 68 | — | https://glovoapp.com/ka/ge/batumi/stores/nikora-bat |
-| ⭐ Чипсы Lay's «Рибай-стик» с перцем, 140 г | Nikora (Glovo) | 7,55 | 4,99 | 170 | — | https://glovoapp.com/ka/ge/batumi/stores/nikora-bat |
-| Масло сливочное 82%, 200 г «Oldenburger» | Nikora (Glovo) | 11,50 | 4,99 | 170 | — | https://glovoapp.com/ka/ge/batumi/stores/nikora-bat |
-| Масло сливочное 82%, 200 г «President» | Daily | 11,45 | 5,99 | 204 | 31.12 | https://t.me/skidki_ge/77034 |
-| Масло сливочное 82%, 200 г «Loyez Woessen» | Spar | 9,50 | 4,99 | 170 | 31.12 | https://t.me/skidki_ge/77027 |
-| Масло сливочное 200 г «Valio» | Europroduct | 14,95 | 6,99 | 238 | 03.01 | https://t.me/skidki_ge/76986 |
-| Сметана «Milla» 25%, 300 г | Spar | 4,30 | 2,49 | 85 | 31.12 | https://t.me/skidki_ge/77027 |
-| Сметана «Президент» 20%, 325 г | Agrohub (Glovo) | 7,20 | 4,95 | 168 | — | https://glovoapp.com/ka/ge/batumi/stores/agrohubbat |
-| Сметана, 800 г | Kalata | 7,90 | 5,99 | 204 | 12.01 | https://t.me/skidki_ge/77048 |
-| Творог «Сантино», 320 г | Daily | 6,95 | 4,99 | 170 | 31.12 | https://t.me/skidki_ge/77034 |
-| Куриные окорочка «Sando», 1 кг | Daily | 7,50 | 5,99 | 204 | 03.01 | https://t.me/skidki_ge/77043 |
-| Говядина замороженная без кости, 700 г | Daily | 15,95 | 12,99 | 442 | 03.01 | https://t.me/skidki_ge/77043 |
-| Ветчина «Мандолина», 1 кг | Carrefour | 28,95 | 16,99 | 578 | 31.12 | https://t.me/skidki_ge/77038 |
-| Бекон «Monelli» копчёный, 300 г | Spar | 14,95 | 8,99 | 306 | 31.12 | https://t.me/skidki_ge/77027 |
-| Куриное филе замороженное, 0,5 кг | Carrefour | 7,95 | 3,69 | 125 | 31.12 | https://t.me/skidki_ge/76968 |
+| ⭐ Помидоры розовые импортные 500 г | Nikora (Glovo) | 3.43 | 2.25 | 77 | — | https://glovoapp.com/ka/ge/batumi/stores/nikora-bat |
+| ⭐ Сыр 45% | Nikora | 22.95 | 15.99 | 544 | 31.12 | https://t.me/skidki_ge/77095 |
+| ⭐ Сыр «Санебо» Альпийский 45%, 530 г | Spar | 22.95 | 15.99 | 544 | 31.12 | https://t.me/skidki_ge/77082 |
+| ⭐ Сыр Гауда | Nikora | 8.95 | 5.49 | 187 | 31.12 | https://t.me/skidki_ge/77095 |
+| ⭐ Сыр бри | Nikora | 10.95 | 7.99 | 272 | 31.12 | https://t.me/skidki_ge/77095 |
+| ⭐ Молоко 3.6% 1 л «Asturiana» | Daily | 5.60 | 2.99 | 102 | 31.12 | https://t.me/skidki_ge/77087 |
+| ⭐ Молоко 3.2% 1 л | Spar | 5.95 | 2.99 | 102 | 5.01 | https://t.me/skidki_ge/77103 |
+| ⭐ Молоко 1.5% 1 л «Oldenburger» | Nikora (Glovo) | 7.50 | 3.99 | 136 | — | https://glovoapp.com/ka/ge/batumi/stores/nikora-bat |
+| ⭐ Йогурт Mila, чёрная слива 3.5% 115 г | IOLI (Wolt) | 1.45 | 1.09 | 37 | — | https://wolt.com/en/geo/batumi/venue/ioli-batumi |
+| ⭐ Детский йогурт Mila, персик 3.5% 100 г | IOLI (Wolt) | 1.45 | 1.09 | 37 | — | https://wolt.com/en/geo/batumi/venue/ioli-batumi |
+| ⭐ Яйца «Дила» 10 шт | Spar | 5.80 | 3.59 | 122 | 5.01 | https://t.me/skidki_ge/77103 |
+| ⭐ Яйца 1 кат. 10 шт | Ori Nabiji | 3.55 | 2.29 | 78 | 31.12 | https://t.me/skidki_ge/77123 |
+| ⭐ Яйца «Кумис» I кат. 10 шт | IOLI (Wolt) | 5.65 | 4.99 | 170 | — | https://wolt.com/en/geo/batumi/venue/ioli-batumi |
+| ⭐ Сок вишнёвый нектар Campa 750 мл | Nikora | 8.45 | 4.99 | 170 | 31.12 | https://t.me/skidki_ge/77095 |
+| ⭐ Сок яблочный Sandora 0.97 л | IOLI (Wolt) | 6.95 | 5.49 | 187 | — | https://wolt.com/en/geo/batumi/venue/ioli-batumi |
+| ⭐ Coca-Cola / Sprite (ПЭТ) | Libre | 3.65 | 2.49 | 85 | 3.01 | https://t.me/skidki_ge/77131 |
+| ⭐ Fanta (ПЭТ) | Nikora | 3.75 | 2.49 | 85 | 31.12 | https://t.me/skidki_ge/77095 |
+| ⭐ Лимонад «Зедазени» 1 л | Magniti (Wolt) | 2.99 | 1.79 | 61 | — | https://wolt.com/en/geo/batumi/venue/magniti-pushkini |
+| ⭐ Лимонад 2 л | Kalata | 4.40 | 2.49 | 85 | 31.12 | https://t.me/skidki_ge/77092 |
+| ⭐ Холодный чай персик «Fuze Tea» 1 л | Nikora (Glovo) | 2.99 | 1.99 | 68 | — | https://glovoapp.com/ka/ge/batumi/stores/nikora-bat |
+| ⭐ Шоколад Milka 300 г | Spar | 19.95 | 6.99 | 238 | 3.01 | https://t.me/skidki_ge/77130 |
+| ⭐ Шоколад Milka MMMAX 275 г | Daily | 16.95 | 7.99 | 272 | 2.01 | https://t.me/skidki_ge/77139 |
+| ⭐ Шоколадный батончик Snickers Super 75 г | Spar | 4.49 | 2.69 | 91 | 31.12 | https://t.me/skidki_ge/77082 |
+| ⭐ Шоколад Alpen Gold | Ori Nabiji | 4.10 | 2.99 | 102 | 2.01 | https://t.me/skidki_ge/77125 |
+| ⭐ Конфеты Picasso, шоколадные наборы 310 г | Nikora | 49.95 | 34.99 | 1190 | 31.12 | https://t.me/skidki_ge/77095 |
+| ⭐ Конфеты Picasso Truffels 195 г | Nikora | 22.50 | 14.99 | 510 | 31.12 | https://t.me/skidki_ge/77095 |
+| ⭐ Конфеты «Как так?» | Ori Nabiji | 6.50 | 3.99 | 136 | 31.12 | https://t.me/skidki_ge/77079 |
+| ⭐ Конфеты Glaze | Ori Nabiji | 5.80 | 3.99 | 136 | 31.12 | https://t.me/skidki_ge/77079 |
+| ⭐ Печенье «Юбилейное» 112 г | Magniti | 2.95 | 0.89 | 30 | 5.01 | https://t.me/skidki_ge/77106 |
+| ⭐ Бисквит «Барни» 150 г | Spar | 8.85 | 2.79 | 95 | 5.01 | https://t.me/skidki_ge/77103 |
+| ⭐ Печенье Orion Choco Pie 12 шт | Libre | 12.20 | 5.99 | 204 | 3.01 | https://t.me/skidki_ge/77131 |
+| ⭐ Чипсы Lay's классические 117 г | IOLI (Wolt) | 7.59 | 3.99 | 136 | — | https://wolt.com/en/geo/batumi/venue/ioli-batumi |
+| ⭐ Чипсы Lay's стейк с перцем 140 г | Nikora (Glovo) | 7.55 | 4.99 | 170 | — | https://glovoapp.com/ka/ge/batumi/stores/nikora-bat |
+| Маринованные огурцы «Marneuli» 1 л | Spar | 9.15 | 4.99 | 170 | 31.12 | https://t.me/skidki_ge/77082 |
+| Курага Bahçeden | Nikora | 13.45 | 8.99 | 306 | 31.12 | https://t.me/skidki_ge/77095 |
+| Филе курицы «Grakom» замороженное 500 г | Daily | 6.50 | 3.79 | 129 | 31.12 | https://t.me/skidki_ge/77087 |
+| Филе курицы «Supremo» охлаждённое 500 г | Spar | 8.55 | 3.99 | 136 | 31.12 | https://t.me/skidki_ge/77082 |
+| Бекон «Monelsi» копчёный 300 г | Daily | 14.95 | 8.99 | 306 | 31.12 | https://t.me/skidki_ge/77087 |
+| Салями «Campofrio Tapas» | Nikora | 7.30 | 4.99 | 170 | 31.12 | https://t.me/skidki_ge/77095 |
+| Сосиски «Chef Meister» | Libre | 8.80 | 6.99 | 238 | 3.01 | https://t.me/skidki_ge/77131 |
+| Масло сливочное «Lakeland» 250 г | Daily | 12.95 | 6.99 | 238 | 31.12 | https://t.me/skidki_ge/77087 |
+| Сгущённое молоко «Алексеевское» 380 г | Daily | 7.20 | 3.99 | 136 | 31.12 | https://t.me/skidki_ge/77087 |
+| Творог «Santino» 320 г | IOLI (Wolt) | 6.95 | 5.59 | 190 | — | https://wolt.com/en/geo/batumi/venue/ioli-batumi |
+| Мука пшеничная 1 кг | Libre | 1.95 | 1.49 | 51 | 3.01 | https://t.me/skidki_ge/77131 |
+| Сахар 1 кг | Magniti | 2.45 | 1.29 | 44 | 5.01 | https://t.me/skidki_ge/77106 |
+| Масло подсолнечное 1 л | Magniti | 4.45 | 3.49 | 119 | 5.01 | https://t.me/skidki_ge/77106 |
+| Масло оливковое Pomace «Кампанья» 500 мл | Spar | 14.95 | 5.99 | 204 | 5.01 | https://t.me/skidki_ge/77103 |
